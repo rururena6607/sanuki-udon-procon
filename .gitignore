@@ -1,0 +1,20 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Vercel
+.vercel/
+
+# Vite
+.vite/
+
+# misc
+.DS_Store
+
+# server の一時リプレイ出力（visualizer/public のフィクスチャは同梱する）
+/packages/server/replay.json

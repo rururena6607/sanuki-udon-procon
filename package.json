@@ -1,0 +1,29 @@
+{
+  "name": "sanuki-udon-procon",
+  "private": true,
+  "version": "0.1.0",
+  "description": "プロコン競技『うどん収集』ゲームシステム (engine + server + visualizer + sample AI)",
+  "workspaces": [
+    "packages/engine",
+    "packages/server",
+    "packages/agent",
+    "apps/visualizer",
+    "apps/web"
+  ],
+  "scripts": {
+    "build:engine": "npm run build --workspace packages/engine",
+    "build:libs": "npm run build --workspace packages/engine && npm run build --workspace packages/server",
+    "build": "npm run build --workspace packages/engine && npm run build --workspace packages/server && npm run build --workspace packages/agent",
+    "test": "npm run test --workspace packages/engine",
+    "server": "npm run dev --workspace packages/server",
+    "viz": "npm run dev --workspace apps/visualizer",
+    "web": "npm run dev --workspace apps/web"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
